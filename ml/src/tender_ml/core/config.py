@@ -1,0 +1,10 @@
+DEFAULT_OLLAMA_BASE_URL = "http://ollama:11434"
+DEFAULT_EMBEDDING_MODEL = "qwen3-embedding:0.6b"
+DEFAULT_QDRANT_HOST = "qdrant"
+DEFAULT_QDRANT_PORT = 6333
+DEFAULT_QDRANT_COLLECTION = "product_vectors"
+DEFAULT_RETRIEVAL_QDRANT_COLLECTION = "product_vectors_v1"  # actually working collection name
+DEFAULT_CTE_DATA_DIR = "cte_data"
+DEFAULT_TFIDF_CTE_FILENAME = "cte_lemm.parquet"
+DEFAULT_SPELLCHECK_PARQUET_PATH = "cte_data/cte_nodups_reboot.parquet"
+DEFAULT_EMBED_BATCH_SIZE = 128

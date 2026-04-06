@@ -1,0 +1,10 @@
+# Backend compatibility-only mock ML service.
+# Do not deploy this compose stack to production.
+services:
+  ml:
+    build:
+      context: ./ml
+      dockerfile: deploy/Dockerfile.mock
+    ports:
+      - "8000:8000"
+    restart: unless-stopped

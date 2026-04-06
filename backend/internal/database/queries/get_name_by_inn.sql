@@ -1,0 +1,1 @@
+SELECT name FROM inns WHERE inn_id = $1;
